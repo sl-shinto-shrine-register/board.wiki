@@ -1,0 +1,4 @@
+- [Home](https://github.com/sl-shinto-shrine-register/v1/wiki)
+    - [Database](https://github.com/sl-shinto-shrine-register/v1/wiki/Database)
+    - [Website](https://github.com/sl-shinto-shrine-register/v1/wiki/Website)
+    - [Board](https://github.com/sl-shinto-shrine-register/board/wiki)
